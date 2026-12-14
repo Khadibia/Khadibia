@@ -15,7 +15,7 @@ export function Skills() {
               <h3 className="text-sm text-foreground">{entry.degree}</h3>
               <p className="text-sm text-muted">{entry.institution}</p>
               <span className="font-mono text-xs text-muted/80">
-                {entry.start} — {entry.end}
+                {entry.start} – {entry.end}
               </span>
             </div>
           ))}

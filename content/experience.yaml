@@ -1,28 +1,13 @@
 roles:
-  - company: Cencori
-    title: AI Engineer
-    start: "2026-06"
-    end: present
-    bullets:
-      - Built @cencori/mcp, Cencori's official Model Context Protocol server — a stdio adapter over Cencori's HTTP APIs for web search, docs, gateway metrics, memory, agents, sessions, governance, and multimodal inference.
-      - Implemented explicit action tiers (read, write, destructive) with capability flags for MCP clients such as Cursor and Claude Desktop.
-      - Shipped first-party Web tools (web_search, web_fetch, web_extract, web_browse) backed by Cencori's crawler and hybrid index.
-    tags:
-      - MCP
-      - TypeScript
-      - AI Agents
-      - Tool Calling
-      - Governance
-
   - company: FieldWatch
     title: Machine Learning & Backend Engineer
     start: "2025-10"
     end: present
     bullets:
-      - Built and deployed computer vision models for semantic segmentation and object detection on aerial, drone, and satellite imagery, fine-tuning DeepLab and Meta's Segment Anything Model (SAM) to achieve an IoU of 0.94.
-      - Designed and deployed ML services on Google Cloud Platform via Cloud Run and Compute Engine, serving models through REST APIs for scalable, low-latency inference.
-      - Containerised models with Docker, managing autoscaling, versioning, and artifact storage on GCS.
-      - Applied geospatial ML workflows using QGIS for annotation, validation, and spatial analysis.
+      - Fine-tuned YOLO, DeepLab, and Meta SAM on 3,100 labelled aerial, drone, and satellite tiles for segmentation and detection, reaching 0.94 IoU with DeepLab.
+      - Developed a powerline defect detector (YOLO11-s, INT8) reaching 0.726 Box AP vs. 0.721 published at ~10.6 MB and CPU-capable; built a SAM3 pipeline detecting poles, transformers, and insulators in drone imagery.
+      - Built and operate the production GPU inference backend (FastAPI, SAM3) behind a Cloud Run proxy, serving vectorization from drone and satellite rasters.
+      - Built geometry post-processing (morphology, orthogonalization) that turns raw SAM masks into clean, GIS-ready building polygons.
     tags:
       - Python
       - PyTorch
@@ -36,12 +21,27 @@ roles:
       - QGIS
       - MLOps
 
+  - company: Cencori
+    title: AI Engineer
+    start: "2026-06"
+    end: "2026-09"
+    bullets:
+      - Built @cencori/mcp, Cencori's official Model Context Protocol server, a stdio adapter over Cencori's HTTP APIs for web search, docs, gateway metrics, memory, agents, sessions, governance, and multimodal inference.
+      - Implemented explicit action tiers (read, write, destructive) with capability flags for MCP clients such as Cursor and Claude Desktop.
+      - Shipped first-party Web tools (web_search, web_fetch, web_extract, web_browse) backed by Cencori's crawler and hybrid index.
+    tags:
+      - MCP
+      - TypeScript
+      - AI Agents
+      - Tool Calling
+      - Governance
+
   - company: Ihifix Technologies
     title: ML/AI Engineer
     start: "2025-02"
-    end: present
+    end: "2026-11"
     bullets:
-      - Built Bumblebee, a 27-tool MCP-powered AI agent connecting LLaMA to live business systems via stdio transport — handling voice input, natural language queries, email automation, and SMS triggering.
+      - Built Bumblebee, a 27-tool MCP-powered AI agent connecting LLaMA to live business systems via stdio transport, handling voice input, natural language queries, email automation, and SMS triggering.
       - Shipped ChurnPred, a production MLOps pipeline on 37,000 records with an XGBoost champion model (ROC-AUC 0.976, F1 0.939) tracked via MLflow and served through a Dockerised FastAPI inference API.
       - Designed RAG pipelines grounding LLM responses on internal datasets, reducing hallucinations in production workflows.
       - Built and orchestrated AI automation workflows using n8n, integrating LLM outputs into live business processes.

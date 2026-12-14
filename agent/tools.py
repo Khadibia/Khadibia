@@ -54,7 +54,7 @@ def get_career_narrative() -> str:
             f"I studied {e.get('degree')} at {e.get('institution')} ({e.get('start')}–{e.get('end')})."
         )
     parts.append(
-        "I moved into data science and ML/AI engineering, building production systems — from MLOps and computer vision at FieldWatch, "
+        "I moved into data science and ML/AI engineering, building production systems, from MLOps and computer vision at FieldWatch, "
         "to MCP-powered agents like Bumblebee at Ihifix, and Cencori's official MCP server."
     )
     for role in roles[:3]:

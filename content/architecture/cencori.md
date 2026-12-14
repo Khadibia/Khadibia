@@ -1,6 +1,6 @@
 # Cencori MCP Server (@cencori/mcp)
 
-I built Cencori's official Model Context Protocol server — a thin stdio adapter over Cencori's public HTTP APIs.
+I built Cencori's official Model Context Protocol server, a thin stdio adapter over Cencori's public HTTP APIs.
 
 ## What it exposes
 

@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Anthony Enujeko · ML/AI Engineer",
   description:
-    "Portfolio of Anthony Enujeko — ML/AI engineer building production AI systems. Chat with Khadibia to explore projects and experience.",
+    "Portfolio of Anthony Enujeko, ML/AI engineer building production AI systems. Chat with Khadibia to explore projects and experience.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

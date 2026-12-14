@@ -80,7 +80,7 @@ export function ChatPanel() {
         {messages.length === 0 && (
           <div className="rounded-xl border border-dashed border-border/80 bg-background/40 p-4">
             <p className="text-sm text-muted">
-              Start with a question — Khadibia pulls answers from Anthony&apos;s portfolio content.
+              Start with a question; Khadibia pulls answers from Anthony&apos;s portfolio content.
             </p>
             <div className="mt-4">
               <HintButtons onSelect={sendMessage} disabled={loading} />

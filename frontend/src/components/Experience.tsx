@@ -2,7 +2,7 @@ import { getExperience } from "@/lib/content";
 import type { ExperienceRole } from "@/lib/types";
 
 function formatDate(start: string, end: string): string {
-  return `${start} — ${end}`;
+  return `${start} – ${end}`;
 }
 
 function RoleCard({ role }: { role: ExperienceRole }) {

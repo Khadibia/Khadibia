@@ -6,9 +6,9 @@
 
 ## 🧠 What I do
 
-- **AI Agents & MCP** — building tool-calling agents and Model Context Protocol servers that connect LLMs to real systems
-- **MLOps** — production pipelines with experiment tracking, champion/challenger setups, and containerised inference APIs
-- **Computer Vision & Geospatial ML** — segmentation and detection (SAM, DeepLab, YOLO) on aerial/satellite imagery, deployed on GCP
+- **AI Agents & MCP**: building tool-calling agents and Model Context Protocol servers that connect LLMs to real systems
+- **MLOps**: production pipelines with experiment tracking, champion/challenger setups, and containerised inference APIs
+- **Computer Vision & Geospatial ML**: segmentation and detection (SAM, DeepLab, YOLO) on aerial/satellite imagery, deployed on GCP
 
 ## 🛠️ Tech
 
@@ -20,6 +20,8 @@
 ![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
 
 ## 🌐 Live portfolio
 
@@ -27,7 +29,7 @@
 
 ## 📌 This repo
 
-This repository is my **portfolio + Khadibia agent** — a single-service deployment (static Next.js UI + FastAPI) where [Khadibia](https://github.com/Khadibia), an agent I built with `smolagents` + Groq, answers questions about my experience, projects, and skills.
+This repository is my **portfolio + Khadibia agent**: a single-service deployment (static Next.js UI + FastAPI) where [Khadibia](https://github.com/Khadibia), an agent I built with `smolagents` + Groq, answers questions about my experience, projects, and skills.
 
 ## 📫 Reach me
 
